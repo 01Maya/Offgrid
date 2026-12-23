@@ -7,3 +7,6 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 **Live Preview:** https://offgrid01.vercel.app/  
 
 ---
+
+## Website Sections
+
