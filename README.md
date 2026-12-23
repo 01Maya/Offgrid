@@ -10,3 +10,4 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 
 ## Website Sections
 
+- **Hero:** Brand introduction with a bold headline and featured travel imagery.
