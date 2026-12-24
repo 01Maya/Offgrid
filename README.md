@@ -13,3 +13,4 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 - **Hero:** Brand introduction with a bold headline and featured travel imagery.
 - **About:** Introduction to the OFFGRID brand and its philosophy.
 - **Featured Collection:** Showcase of selected travel products.
+- **Product Showcase:** Dedicated visuals and details highlighting product designs.
