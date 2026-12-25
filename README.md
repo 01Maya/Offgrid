@@ -22,3 +22,5 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 
 ## Features
 
+- Minimal editorial-inspired design.  
+  
