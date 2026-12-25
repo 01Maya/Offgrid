@@ -19,3 +19,6 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 - **Footer:** Navigation links and brand information.
 
 ---
+
+## Features
+
