@@ -24,4 +24,5 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 
 - Minimal editorial-inspired design.  
 - Clean layouts, bold typography, and carefully balanced whitespace.
-
+- Responsive and mobile-friendly layout.  
+  
