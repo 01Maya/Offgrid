@@ -16,6 +16,6 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 - **Product Showcase:** Dedicated visuals and details highlighting product designs.
 - **Features:** Highlights of product functionality and design.
 - **Newsletter:** Signup section for updates and brand announcements.
-
+- **Footer:** Navigation links and brand information.
 
 ---
