@@ -27,3 +27,4 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 - Responsive and mobile-friendly layout.  
 - Optimized browsing experience across desktop, tablet, and mobile.
 
+---
