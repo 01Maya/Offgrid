@@ -28,6 +28,8 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 - Optimized browsing experience across desktop, tablet, and mobile.
 - Product-focused presentation.  
 - Clear visuals and layouts keep attention on the travel collection.
-
+- Interactive UI elements.  
+  Subtle interactions make browsing feel more engaging.
+- Smooth navigation. 
 
 ---
