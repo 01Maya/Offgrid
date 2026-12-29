@@ -37,3 +37,4 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 ## Tech Stack
 
 • **NextJs**
+• **Tailwind Css**
