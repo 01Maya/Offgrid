@@ -36,5 +36,10 @@ A modern travel goods website featuring a minimal aesthetic, bold typography, an
 
 ## Tech Stack
 
-• **NextJs**
-• **Tailwind Css**
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Vercel
